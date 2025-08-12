@@ -1,7 +1,16 @@
-# Youtube-youtube-bot
-A bot for automating YouTube tasks like commenting, liking, or managing playlists.
-This bot automates various tasks on YouTube such as posting comments, liking videos, subscribing to channels, and more using the YouTube Data API.
-Auto-comment on videos
-Auto-like videos
-Subscribe/unsubscribe to channels
-Fetch video or channel data
+# YouTube Automation Bot
+
+A bot to automate various tasks on YouTube, including commenting, liking, and subscribing, using the YouTube Data API.
+
+## Features
+- Post automated comments on videos
+- Like and dislike videos automatically
+- Subscribe or unsubscribe to channels
+- Retrieve video and channel metadata
+
+## Installation
+
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/finestouch/youtube-bot.git
+   cd youtube-bot
